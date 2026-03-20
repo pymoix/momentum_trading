@@ -25,8 +25,7 @@ con_bbdata = pyodbc.connect('DRIVER={SQL Server};SERVER=swcapf7250PV;DATABASE=BB
 tmpfolder = 'C:\\Temp\\'
 '''
 
-#path = 'H:\\Daten\\ARP\\Portfolio Construction\\Regimes\\'
-path = 'D:\\Education & Research\\Programming\\Python\\Tests GTAA\\TestNewEnvironment\\Old Test_ data Davide\\'
+path = 'H:\\Daten\\ARP\\Portfolio Construction\\Regimes\\'
 
 path_input = path +  'input\\'
 path_output =  path + 'tests\\'
